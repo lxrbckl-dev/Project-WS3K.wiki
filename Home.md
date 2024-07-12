@@ -2,6 +2,7 @@
 > Get alerted when a Discord user starts typing in a specific Discord channel.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
