@@ -1,7 +1,5 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project WS3K
+> Get alerted when a Discord user starts typing in a specific Discord channel.
 
 ---
 ### Why it's discontinued?
